@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.env
+.env.local
+*.pyc
+__pycache__/
+backend/cache/
+backend/.env
+.vercel
+extracted_docs.json
+extracted_excel.json
+DEMO_VIDEO_PREPARATION_GUIDE.pdf
+*.pdf.tmp
